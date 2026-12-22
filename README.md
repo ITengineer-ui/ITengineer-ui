@@ -18,9 +18,9 @@ synthetic data, tests, Docker images and documentation in English and Russian.
 |---|---|
 | [**agent-platform**](https://github.com/ITengineer-ui/agent-platform) | Tool-using agents with *structural* guard rails: write tools hidden unless the request asks for a change, human approval for every write, invented numbers flagged, a BM25 tool router with an eval set; plus an event bus, a leased task queue and a multi-agent council. |
 | [**ai-accountant**](https://github.com/ITengineer-ui/ai-accountant) 🔒 | Accounting assistant grounded in the ledger: every figure traced to ledger data, deterministic bank reconciliation, and self-review lessons that only take effect once a person approves them. |
-| [**farm-ops-agent**](https://github.com/ITengineer-ui/farm-ops-agent) | Herd-book assistant and morning report: code computes, the model writes, a note with an unbacked number is thrown away; Poisson-based mortality spike detection (20/20 found, 1 false alarm in 480). |
+| [**farm-ops-agent**](https://github.com/ITengineer-ui/farm-ops-agent) 🔒 | Herd-book assistant and morning report: code computes, the model writes, a note with an unbacked number is thrown away; Poisson-based mortality spike detection (20/20 found, 1 false alarm in 480). |
 | [**legal-rag**](https://github.com/ITengineer-ui/legal-rag) | Legal and tax Q&A over statutes split by article, hybrid retrieval, and a post-check that flags any article number the model cites without having retrieved it. |
-| [**solar-agent**](https://github.com/ITengineer-ui/solar-agent) | Solar and battery monitoring with debounced outage alerts and a chat agent where members see only their stations and every setting change needs the same admin's confirmation. |
+| [**solar-agent**](https://github.com/ITengineer-ui/solar-agent) 🔒 | Solar and battery monitoring with debounced outage alerts and a chat agent where members see only their stations and every setting change needs the same admin's confirmation. |
 
 ### Generative media
 
