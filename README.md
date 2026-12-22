@@ -12,6 +12,8 @@ synthetic data, tests, Docker images and documentation in English and Russian.
 
 🔒 marks products with closed source: their pages describe what they do, the code is available on request.
 
+**Contact:** Telegram [@gorlyli](https://t.me/gorlyli)
+
 ### AI agents you can trust
 
 | Project | What it is |
