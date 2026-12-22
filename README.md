@@ -37,7 +37,7 @@ synthetic data, tests, Docker images and documentation in English and Russian.
 | Project | What it is |
 |---|---|
 | [**gb10-inference-notes**](https://github.com/ITengineer-ui/gb10-inference-notes) | Measured notes on serving LLMs on an NVIDIA GB10 box and on two of them over ConnectX-7: vLLM vs Ollama (638 vs 90 tok/s), KV-cache sizing on unified memory, three models on 16 real tasks. |
-| [**llm-gateway**](https://github.com/ITengineer-ui/llm-gateway) | One ingress for ~20 LLM consumers: per-agent limits, circuit breaker, failover, cache with single-flight, model routing, and a fail-open transparent-proxy mode. |
+| [**llm-gateway**](https://github.com/ITengineer-ui/llm-gateway) 🔒 | One ingress for ~20 LLM consumers: per-agent limits, circuit breaker, failover, cache with single-flight, model routing, and a fail-open transparent-proxy mode. |
 
 ### Data, integrations, operations
 
